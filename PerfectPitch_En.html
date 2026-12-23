@@ -116,7 +116,7 @@ document.addEventListener('keydown', (event) => { //listen the keyboard events
   var name = event.key;
   var code = event.code;
   console.log('Key pressed '+name+'  Key code value: '+code);
-  tmp=notan % 12;//descobrir a letra que corresponde a nota tocada
+  tmp=notan % 12; //find out which letter corresponds to the played note
   console.log(tmp)
   if (respondida && name=='ArrowRight'){
    proxima(1);
@@ -134,7 +134,7 @@ document.addEventListener('keydown', (event) => { //listen the keyboard events
    respondida=true;
    changeBgColor('#FFAAAA'); //and turn red the background
   }
-  porc=Math.trunc( acertos/(acertos+erros)*100 )
+  porc=Math.trunc( acertos/(acertos+erros)*100 )   //calculates % of right answers
   console.log(porc)
   document.getElementById("labelpo").textContent =porc+'%';
 }, false);
